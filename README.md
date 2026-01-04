@@ -10,6 +10,9 @@ Ce projet est un chatbot intelligent conçu pour répondre à toutes vos questio
 
 Pour cela, il suffit d’ajouter vos fichiers (PDF, TXT, CSV, Markdown) sur la CAN 2025 dans le dossier `backend/data/docs/`, puis d’utiliser l’interface web ou l’API pour poser vos questions.
 
+Données utilisées
+- Les documents et tables fournis pour alimenter le chatbot proviennent principalement de Wikipédia (articles, pages de match, tableaux de résultats). Ces données sont utilisées pour indexer le contenu et permettre des réponses basées sur les sources. Veillez à respecter la licence de Wikipédia (CC BY‑SA) lors de la réutilisation ou de la publication des extraits.
+
 ---
 
 # RAG Q&A Chatbot 🤖
