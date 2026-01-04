@@ -1,0 +1,7 @@
+﻿docker-compose.yml
+backend/vector_store/
+backend/data/
+.env
+*.sqlite3
+node_modules/
+dist/
